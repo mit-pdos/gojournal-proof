@@ -1,6 +1,6 @@
 module gojournal-proof
 
-go 1.24.10
+go 1.26
 
 tool (
 	github.com/goose-lang/goose/cmd/goose
@@ -11,7 +11,8 @@ require (
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
 	github.com/buger/jsonparser v1.1.1 // indirect
 	github.com/fatih/color v1.18.0 // indirect
-	github.com/goose-lang/goose v0.9.3 // indirect
+	github.com/goose-lang/goose v0.10.0 // indirect
+	github.com/goose-lang/goose/testdata/examples v0.0.0-20260407224115-3be88bbb4982 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
